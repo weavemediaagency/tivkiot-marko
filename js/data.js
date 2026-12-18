@@ -104,30 +104,33 @@ window.TERMIN_DATA = {
     clients: []
   },
 
-  // SAMPLE reviews: placeholder names and text, shown with a "sample" tag.
-  // Real reviews come from clients through the "Add review" button.
+  // SAMPLE reviews, written for the demo. The names and texts are made up.
+  // Each one shows a small "sample" tag on the page. Delete them all before the
+  // site takes real bookings; real reviews come in through "Add review".
   reviews: [
-    { id: 'r1', sample: true, name: 'Клиент 1', rating: 5, date: '2026-12-17', serviceId: 'cutbeard', staffId: 's1',
-      text: { mk: 'Пример текст на рецензија.', en: 'Sample review text.' } },
-    { id: 'r2', sample: true, name: 'Клиент 2', rating: 5, date: '2026-12-16', serviceId: 'cut', staffId: 's1',
-      text: { mk: 'Пример текст на подолга рецензија, за да се види како изгледа во два реда на страницата.',
-              en: 'Sample text for a longer review, to show how two lines look on the page.' },
-      reply: { date: '2026-12-16', text: { mk: 'Пример одговор од берберницата.', en: 'Sample reply from the barbershop.' } } },
-    { id: 'r3', sample: true, name: 'Клиент 3', rating: 5, date: '2026-12-16', serviceId: 'fade', staffId: 's1' },
-    { id: 'r4', sample: true, name: 'Клиент 4', rating: 4, date: '2026-12-15', serviceId: 'cut', staffId: 's1',
-      text: { mk: 'Пример текст на рецензија.', en: 'Sample review text.' } },
-    { id: 'r5', sample: true, name: 'Клиент 5', rating: 5, date: '2026-12-14', serviceId: 'beard', staffId: 's1' },
-    { id: 'r6', sample: true, name: 'Клиент 6', rating: 5, date: '2026-12-12', serviceId: 'premium', staffId: 's1',
-      text: { mk: 'Пример текст на рецензија.', en: 'Sample review text.' } },
-    { id: 'r7', sample: true, name: 'Клиент 7', rating: 5, date: '2026-12-11', serviceId: 'cut', staffId: 's1' },
-    { id: 'r8', sample: true, name: 'Клиент 8', rating: 5, date: '2026-12-10', serviceId: 'fadebeard', staffId: 's1',
-      text: { mk: 'Пример текст на рецензија.', en: 'Sample review text.' } },
-    { id: 'r9', sample: true, name: 'Клиент 9', rating: 3, date: '2026-12-08', serviceId: 'buzz', staffId: 's1',
-      text: { mk: 'Пример текст на рецензија со пониска оцена.', en: 'Sample text for a lower-rated review.' },
-      reply: { date: '2026-12-09', text: { mk: 'Пример одговор од берберницата.', en: 'Sample reply from the barbershop.' } } },
-    { id: 'r10', sample: true, name: 'Клиент 10', rating: 5, date: '2026-12-05', serviceId: 'kids', staffId: 's1' },
-    { id: 'r11', sample: true, name: 'Клиент 11', rating: 5, date: '2026-12-03', serviceId: 'cutbeard', staffId: 's1',
-      text: { mk: 'Пример текст на рецензија.', en: 'Sample review text.' } },
-    { id: 'r12', sample: true, name: 'Клиент 12', rating: 5, date: '2026-11-28', serviceId: 'cut', staffId: 's1' }
+    { id: 'r1', sample: true, name: 'Александар', rating: 5, date: '2026-12-17', serviceId: 'cutbeard', staffId: 's1',
+      text: { mk: 'Најдобар фејд што сум го имал. Брадата ја среди до детаљ.', en: 'Best fade I have had. The beard was done down to the detail.' } },
+    { id: 'r2', sample: true, name: 'Стефан', rating: 5, date: '2026-12-16', serviceId: 'cut', staffId: 's1',
+      text: { mk: 'Закажав од телефон за една минута и влегов точно на време. Шишањето испадна баш како што барав.',
+              en: 'Booked from my phone in a minute and got in right on time. The cut came out exactly as I asked.' },
+      reply: { date: '2026-12-16', text: { mk: 'Фала, се гледаме наскоро!', en: 'Thanks, see you soon!' } } },
+    { id: 'r3', sample: true, name: 'Никола', rating: 5, date: '2026-12-16', serviceId: 'fade', staffId: 's1' },
+    { id: 'r4', sample: true, name: 'Филип', rating: 4, date: '2026-12-15', serviceId: 'cut', staffId: 's1',
+      text: { mk: 'Одлично шишање. Една ѕвезда помалку само затоа што чекав десетина минути.', en: 'Great cut. One star less only because I waited about ten minutes.' } },
+    { id: 'r5', sample: true, name: 'Давид', rating: 5, date: '2026-12-14', serviceId: 'beard', staffId: 's1' },
+    { id: 'r6', sample: true, name: 'Мартин', rating: 5, date: '2026-12-12', serviceId: 'premium', staffId: 's1',
+      text: { mk: 'Комплетната услуга вреди. Шишање, брада, миење, сè на едно место.', en: 'The full service is worth it. Cut, beard, wash, all in one visit.' } },
+    { id: 'r7', sample: true, name: 'Бојан', rating: 5, date: '2026-12-11', serviceId: 'cut', staffId: 's1',
+      text: { mk: 'Со години се шишам кај Марко и не менувам.', en: 'I have been going to Marko for years and I am not changing.' } },
+    { id: 'r8', sample: true, name: 'Кристијан', rating: 5, date: '2026-12-10', serviceId: 'fadebeard', staffId: 's1',
+      text: { mk: 'Чиста работа и добра атмосфера. Препорачувам.', en: 'Clean work and a good atmosphere. Recommended.' } },
+    { id: 'r9', sample: true, name: 'Дарко', rating: 3, date: '2026-12-08', serviceId: 'buzz', staffId: 's1',
+      text: { mk: 'Шишањето е во ред, но терминот ми доцнеше петнаесет минути.', en: 'The cut was fine, but my appointment started fifteen minutes late.' },
+      reply: { date: '2026-12-09', text: { mk: 'Фала за искреноста. Следниот пат почнуваме на време.', en: 'Thanks for being honest. Next time we start on time.' } } },
+    { id: 'r10', sample: true, name: 'Иван', rating: 5, date: '2026-12-05', serviceId: 'kids', staffId: 's1',
+      text: { mk: 'Го донесов синот на прво шишање. Имаше трпение со него, малиот излезе насмеан.', en: 'Brought my son for his first haircut. He was patient with him and the little one left smiling.' } },
+    { id: 'r11', sample: true, name: 'Петар', rating: 5, date: '2026-12-03', serviceId: 'cutbeard', staffId: 's1',
+      text: { mk: 'Секогаш ист квалитет. Топ.', en: 'Same quality every time. Top.' } },
+    { id: 'r12', sample: true, name: 'Горан', rating: 5, date: '2026-11-28', serviceId: 'cut', staffId: 's1' }
   ]
 };

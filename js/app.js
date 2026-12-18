@@ -330,7 +330,7 @@
     $('#svcBody').innerHTML = html;
   }
 
-  const AV = ['#0E8539', '#B45309', '#0E7C66', '#7A3EB1', '#C2410C', '#0F3D2A'];
+  const AV = ['#094D4B', '#B45309', '#0E7C66', '#7A3EB1', '#C2410C', '#1F2937'];
   function avatar(name, photo, cls) {
     if (photo) return '<img class="av ' + (cls || '') + '" src="' + esc(photo) + '" alt="">';
     let h = 0; for (const c of name) h = (h * 31 + c.charCodeAt(0)) % 997;
